@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Task 5 outputs
+model.yml
+model.names.json
+detected.jpg
+annotated.mp4
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
